@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>미주제일장로교회</title>
-<meta name="description" content="미주제일장로교회(First Korean Presbyterian Church) · 뉴저지 리틀페리 · 주일예배 오후 1시 30분">
+<meta name="description" content="미주제일장로교회(First Korean Presbyterian Church), 뉴저지 리틀페리. 주일예배 오후 1시 30분">
 <link rel="canonical" href="https://mijuchurchnj.org/">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="미주제일장로교회">
 <meta property="og:title" content="미주제일장로교회 First Korean Presbyterian Church">
-<meta property="og:description" content="뉴저지 리틀페리 · 주일예배 오후 1시 30분 · 예배 안내, 목회 칼럼, 교회소식">
+<meta property="og:description" content="뉴저지 리틀페리의 한인 장로교회. 주일예배 오후 1시 30분. 예배 안내, 목회 칼럼, 교회소식">
 <meta property="og:url" content="https://mijuchurchnj.org/">
 <meta property="og:image" content="https://mijuchurchnj.org/images/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -133,12 +133,11 @@ section h2 { font-size: clamp(26px, 3.4vw, 36px); margin-bottom: 24px; }
 /* 교회 소개 */
 .about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: start; }
 .principles { display: grid; gap: 0; border-top: 2px solid var(--ink); }
-.principles div { display: grid; grid-template-columns: 56px 1fr; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-.principles span { font-family: var(--font-display); font-size: 22px; color: var(--dawn); }
+.principles > div { padding: 16px 0; border-bottom: 1px solid var(--line); }
 .principles h3 { font-size: 20px; }
 .principles p { margin: 2px 0 0; font-size: 15px; color: var(--muted); }
 .dreams { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
-.dreams div { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+.dreams div { border-top: 2px solid var(--dawn); padding-top: 14px; }
 .dreams h3 { font-size: 18px; margin-bottom: 6px; }
 .dreams p { margin: 0; font-size: 15px; color: var(--muted); }
 
@@ -216,20 +215,24 @@ section[id] { scroll-margin-top: 64px; }
 /* 교회소식 · 주보 */
 .news-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; margin-bottom: 24px; }
 .news-head h2 { margin-bottom: 0; }
-.week { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
-.week + .week { margin-top: 12px; }
-.week summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 18px 22px; }
+.week { border-top: 1px solid var(--line); }
+.week:last-child { border-bottom: 1px solid var(--line); }
+.week[open] { padding-bottom: 8px; }
+.week summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 18px 2px; }
+.week summary:hover .date, .week summary:hover .ptitle { color: var(--dawn); }
 .week summary::-webkit-details-marker { display: none; }
 .week summary::after { content: "펼치기"; margin-left: auto; font-size: 13px; color: var(--muted); }
 .week[open] summary::after { content: "접기"; }
-.week summary:focus-visible { outline: 2px solid var(--dawn); outline-offset: -2px; border-radius: 10px; }
+.week summary:focus-visible { outline: 2px solid var(--dawn); outline-offset: 2px; border-radius: 4px; }
 .week .date { font-family: var(--font-display); font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .week .title { color: var(--muted); font-size: 15px; }
-.week-body { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; padding: 4px 22px 24px; border-top: 1px solid var(--line); }
+.week-body { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; padding: 0 2px 20px;  }
 .week-body h3 { font-size: 16px; font-family: var(--font-body); font-weight: 600; color: var(--dawn); margin: 18px 0 8px; }
 .sermon { font-family: var(--font-display); font-size: 21px; margin: 0; }
 .sermon-ref { margin: 2px 0 0; font-size: 15px; color: var(--muted); }
-.notices { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 15.5px; }
+.notices { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 12px; font-size: 15.5px; }
+.notices .n-title { display: block; font-weight: 600; }
+.notices li > span { color: var(--muted); }
 .pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
 .pages .thumb, .pages .empty-slot { aspect-ratio: 4 / 3; }
 .pages .thumb img { object-fit: contain; background: #fff; }
@@ -247,7 +250,7 @@ section[id] { scroll-margin-top: 64px; }
 .empty-slot { display: grid; place-items: center; aspect-ratio: 3 / 4; border: 1px dashed var(--line); border-radius: 6px; color: var(--muted); font-size: 13px; text-align: center; padding: 8px; }
 .sample { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--line); color: var(--muted); }
 
-.column-body { padding: 18px 22px 10px; border-top: 1px solid var(--line); max-width: none; }
+.column-body { padding: 4px 2px 10px; max-width: none; }
 .column-body .col-img { display: block; width: 100%; max-width: 760px; height: auto; border-radius: 10px; margin: 0 0 20px; }
 .column-body .col-sub { color: var(--muted); font-family: var(--font-display); font-size: 18px; margin: 0 0 18px; }
 .column-body .col-h { font-family: var(--font-display); font-size: 19px; margin: 26px 0 10px; max-width: 34em; }
@@ -262,7 +265,7 @@ section[id] { scroll-margin-top: 64px; }
 .post .ptitle { font-weight: 600; font-size: 17px; flex: 1 1 14em; min-width: 0; }
 .post .pdate { font-size: 13.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .post .pin { font-size: 12px; color: var(--dawn); font-weight: 600; }
-.post-body { padding: 16px 22px 20px; border-top: 1px solid var(--line); }
+.post-body { padding: 4px 2px 16px; }
 .post-body p { max-width: 40em; margin: 0 0 12px; font-size: 16px; line-height: 1.85; }
 .post-body .col-h { font-family: var(--font-display); font-size: 18px; margin: 22px 0 8px; }
 .post-body .pages { margin: 14px 0; }
@@ -281,13 +284,14 @@ section[id] { scroll-margin-top: 64px; }
 .grid .empty-slot { aspect-ratio: 4 / 3; }
 
 .albums-grid { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
-.album-card { font: inherit; color: var(--ink); text-align: left; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 0 0 14px; cursor: pointer; overflow: hidden; display: flex; flex-direction: column; gap: 2px; }
-.album-card:hover { border-color: var(--dawn); }
-.album-cover { position: relative; display: block; aspect-ratio: 4 / 3; background: var(--paper); margin-bottom: 10px; }
+.album-card { font: inherit; color: var(--ink); text-align: left; background: none; border: none; padding: 0; cursor: pointer; display: flex; flex-direction: column; gap: 2px; }
+.album-card:hover .album-title { color: var(--dawn); }
+.album-card:hover img { opacity: .9; }
+.album-cover { position: relative; display: block; aspect-ratio: 4 / 3; background: var(--paper); margin-bottom: 10px; border-radius: 8px; overflow: hidden; }
 .album-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .album-count { position: absolute; right: 8px; bottom: 8px; font-size: 12px; font-weight: 600; background: rgba(20,28,40,.72); color: #fff; padding: 2px 8px; border-radius: 999px; }
-.album-title { font-weight: 600; font-size: 16px; padding: 0 14px; line-height: 1.4; }
-.album-date { font-size: 13px; color: var(--muted); padding: 0 14px; font-variant-numeric: tabular-nums; }
+.album-title { font-weight: 600; font-size: 16px; line-height: 1.4; }
+.album-date { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .more-btn, .back-btn { font: inherit; font-size: 15px; padding: 10px 16px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
 .more-btn { grid-column: 1 / -1; justify-self: center; }
 .album-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-bottom: 20px; }
@@ -408,14 +412,13 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
   <div class="next" aria-live="polite">
     <div class="wrap">
       <span class="pill" id="next-pill">다음 모임</span>
-      <span><strong id="next-name">주일예배 · 주일학교</strong> <span class="muted" id="next-when">매주 주일 오후 1:30</span></span>
+      <span><strong id="next-name">주일예배와 주일학교</strong> <span class="muted" id="next-when">매주 주일 오후 1:30</span></span>
       <span class="muted" id="next-place">165 Main St. Little Ferry</span>
     </div>
   </div>
 
   <section id="about">
     <div class="wrap">
-      <p class="label">About</p>
       <h2>교회 소개</h2>
       <nav class="subnav" aria-label="교회 소개 하위 메뉴">
         <a href="#about">우리 교회</a>
@@ -428,9 +431,9 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
           <p class="lede">특별히 하나님 중심, 성경 중심, 교회 중심의 신앙생활 원리를 가지고 은혜와 감격이 넘치는 예배, 회복과 치유를 경험하는 공동체, 민족과 열방을 위해 영혼구원 사명을 감당하는 교회가 되기를 꿈꾸며 달려가는 교회입니다.</p>
         </div>
         <div class="principles" aria-label="신앙생활의 원리">
-          <div><span>一</span><div><h3>하나님 중심</h3><p>모든 삶의 중심에 하나님을 모십니다</p></div></div>
-          <div><span>二</span><div><h3>성경 중심</h3><p>말씀을 신앙과 생활의 기준으로 삼습니다</p></div></div>
-          <div><span>三</span><div><h3>교회 중심</h3><p>그리스도의 몸 된 공동체를 세워 갑니다</p></div></div>
+          <div><div><h3>하나님 중심</h3><p>모든 삶의 중심에 하나님을 모십니다</p></div></div>
+          <div><div><h3>성경 중심</h3><p>말씀을 신앙과 생활의 기준으로 삼습니다</p></div></div>
+          <div><div><h3>교회 중심</h3><p>그리스도의 몸 된 공동체를 세워 갑니다</p></div></div>
         </div>
       </div>
       <div class="dreams">
@@ -443,7 +446,6 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
 
   <section class="mission" id="mission">
     <div class="wrap">
-      <p class="label">Mission</p>
       <h2>사명 선언문</h2>
       <blockquote>“사람들을 예수 그리스도께로 인도하여, 예수 그리스도의 성숙한 제자로 훈련하고, 세상을 변화시키기 위하여 파송한다.”</blockquote>
       <div class="steps">
@@ -456,7 +458,6 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
 
   <section id="pastor">
     <div class="wrap">
-      <p class="label">Pastor</p>
       <h2>담임목사 소개</h2>
       <div class="pastor">
         <img class="portrait" src="images/pastor.jpg?v=2" alt="양영철 담임목사" width="640" height="800">
@@ -482,7 +483,6 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
 
   <section id="worship">
     <div class="wrap">
-      <p class="label">Worship</p>
       <h2>예배 안내</h2>
       <div class="table-scroll">
         <table class="schedule">
@@ -504,7 +504,6 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
 
   <section id="column">
     <div class="wrap">
-      <p class="label">Column</p>
       <div class="news-head">
         <h2>목회 칼럼</h2>
         <span class="muted">주보에 실리는 담임목사 칼럼입니다</span>
@@ -515,9 +514,8 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
 
   <section id="news">
     <div class="wrap">
-      <p class="label">News</p>
       <div class="news-head">
-        <h2>교회소식 · 주보</h2>
+        <h2>교회소식과 주보</h2>
         <span class="muted">매주 주일 주보와 광고를 올립니다</span>
       </div>
       <div id="news-list"></div>
@@ -527,7 +525,6 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
 
   <section id="board">
     <div class="wrap">
-      <p class="label">Board</p>
       <div class="news-head">
         <h2>게시판</h2>
         <span class="muted">공지, 선교사님 편지, 교회 자료를 올립니다</span>
@@ -539,7 +536,6 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
 
   <section id="gallery">
     <div class="wrap">
-      <p class="label">Gallery</p>
       <h2>교회 갤러리</h2>
       <div class="albums" id="albums" role="group" aria-label="앨범 선택"></div>
       <div class="album-head" id="album-head" hidden></div>
@@ -550,7 +546,6 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
 
   <section id="newcomers">
     <div class="wrap">
-      <p class="label">Welcome</p>
       <h2>처음 오신 분께</h2>
       <div class="welcome">
         <div>
@@ -571,7 +566,6 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
 
   <section id="offering">
     <div class="wrap">
-      <p class="label">Offering</p>
       <h2>헌금 안내</h2>
       <div class="offering">
         <div class="card zelle">
@@ -599,8 +593,7 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
 
   <section id="visit">
     <div class="wrap">
-      <p class="label">Visit</p>
-      <h2>오시는 길 · 연락처</h2>
+      <h2>오시는 길과 연락처</h2>
       <div class="visit">
         <div class="card">
           <h3>교회 주소</h3>
@@ -612,7 +605,7 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
           <ul class="contact">
             <li><span>전화</span><span><a href="tel:+12016992889">(201) 699-2889</a> <button class="copy" type="button" data-copy="(201) 699-2889" id="copy-phone">복사</button></span></li>
             <li><span>이메일</span><span><a href="mailto:mijuchurchnj@gmail.com">mijuchurchnj@gmail.com</a> <button class="copy" type="button" data-copy="mijuchurchnj@gmail.com" id="copy-email">복사</button></span></li>
-            <li><span>주일</span><span>예배 · 주일학교 오후 1:30</span></li>
+            <li><span>주일</span><span>예배와 주일학교 오후 1:30</span></li>
           </ul>
         </div>
       </div>
@@ -622,8 +615,8 @@ footer b { font-family: var(--font-display); color: #f4efe6; font-size: 17px; }
 
 <footer>
   <div class="wrap">
-    <div><b>미주제일장로교회</b><br>First Korean Presbyterian Church · KPCA 고신</div>
-    <div>165 Main St. Little Ferry, NJ 07643<br>(201) 699-2889 · mijuchurchnj@gmail.com</div>
+    <div><b>미주제일장로교회</b><br>First Korean Presbyterian Church<br>재미한인예수교장로회(KPCA) 고신</div>
+    <div>165 Main St. Little Ferry, NJ 07643<br>(201) 699-2889<br>mijuchurchnj@gmail.com</div>
   </div>
 </footer>
 
@@ -921,11 +914,14 @@ var ALBUMS = window.ALBUMS || [];
     if (w.sermon) {
       left.appendChild(el("h3", null, "주일 말씀"));
       left.appendChild(el("p", "sermon", w.sermon.title));
-      left.appendChild(el("p", "sermon-ref", [w.sermon.ref, w.sermon.preacher].filter(Boolean).join(" · ")));
+      left.appendChild(el("p", "sermon-ref", [w.sermon.ref, w.sermon.preacher].filter(Boolean).join(", ")));
     }
     if (w.notices && w.notices.length) {
       left.appendChild(el("h3", null, "교회 소식"));
-      var ul = el("ul", "notices"); w.notices.forEach(function (n) { ul.appendChild(rich("li", n)); }); left.appendChild(ul);
+      var ul = el("ul", "notices"); w.notices.forEach(function (n) {
+        var m = /^\*\*(.+?)\*\*\s*·\s*([\s\S]*)$/.exec(n);
+        if (m) { var li = el("li"); li.appendChild(el("b", "n-title", m[1])); li.appendChild(rich("span", m[2])); ul.appendChild(li); }
+        else ul.appendChild(rich("li", n)); }); left.appendChild(ul);
     }
     var right = el("div");
     right.appendChild(el("h3", null, "주보"));
@@ -951,7 +947,7 @@ var ALBUMS = window.ALBUMS || [];
     var d = el("details", "week"); if (idx === 0) d.open = true;
     var s = el("summary");
     s.appendChild(el("span", "date", cdata.title));
-    s.appendChild(el("span", "title", fmtDate(cdata.date) + (cdata.author ? " · " + cdata.author : "")));
+    s.appendChild(el("span", "title", fmtDate(cdata.date) + (cdata.author ? ", " + cdata.author : "")));
     d.appendChild(s);
     var c = el("div", "column column-body");
     if (cdata.image) { var ci = el("img", "col-img"); ci.src = cdata.image; ci.alt = cdata.title + (cdata.subtitle ? " — " + cdata.subtitle : ""); ci.loading = "lazy"; c.appendChild(ci); }
@@ -989,10 +985,10 @@ var ALBUMS = window.ALBUMS || [];
       (p.body || []).forEach(function (t) { if (t.indexOf("## ") === 0) bd.appendChild(el("h4", "col-h", t.slice(3))); else bd.appendChild(rich("p", t)); });
       if (p.images && p.images.length) { var g = el("div", "pages"); var vl = p.images.map(function (src) { return { src: src, cap: p.title }; }); vl.forEach(function (it, k) { g.appendChild(thumb(it.src, it.cap, vl, k)); }); bd.appendChild(g); }
       if (p.links && p.links.length) { var lk = el("div", "post-links"); p.links.forEach(function (l) { var a = el("a", null, l[0]); a.href = l[1]; lk.appendChild(a); }); bd.appendChild(lk); }
-      var meta = el("div", "post-meta"); meta.appendChild(el("span", null, (p.author ? p.author + " · " : "") + fmtDate(p.date)));
+      var meta = el("div", "post-meta"); meta.appendChild(el("span", null, (p.author ? p.author + ", " : "") + fmtDate(p.date)));
       var cp = el("button", "post-copy", "이 글 링크 복사"); cp.type = "button";
       cp.addEventListener("click", function () { var url = location.origin + location.pathname + "#post-" + p.id;
-        try { navigator.clipboard.writeText(url).then(function () { cp.textContent = "복사됨 · 카톡에 붙여 넣으세요"; }, function () { cp.textContent = url; }); } catch (e) { cp.textContent = url; } });
+        try { navigator.clipboard.writeText(url).then(function () { cp.textContent = "복사됨. 카톡에 붙여 넣으세요"; }, function () { cp.textContent = url; }); } catch (e) { cp.textContent = url; } });
       meta.appendChild(cp); bd.appendChild(meta); d.appendChild(bd); bList.appendChild(d);
     });
   }
@@ -1039,7 +1035,7 @@ var ALBUMS = window.ALBUMS || [];
   function drawAlbum(a) {
     albumsBox.style.display = "none"; head.hidden = false; head.innerHTML = "";
     var back = el("button", "back-btn", "← 앨범 목록"); back.type = "button"; back.addEventListener("click", function () { drawAlbums(); document.getElementById("gallery").scrollIntoView({ behavior: "smooth" }); });
-    head.appendChild(back); head.appendChild(el("h3", null, a.title)); head.appendChild(el("span", "muted", ymd(a.date) + " · " + a.photos.length + "장"));
+    head.appendChild(back); head.appendChild(el("h3", null, a.title)); head.appendChild(el("span", "muted", ymd(a.date) + ", 사진 " + a.photos.length + "장"));
     grid.className = "grid"; grid.innerHTML = "";
     var vl = a.photos.map(function (p) { return { src: p, cap: a.title }; });
     vl.forEach(function (it, k) { var f = el("figure"); f.appendChild(thumb(it.src, it.cap, vl, k)); grid.appendChild(f); });
@@ -1061,7 +1057,7 @@ var ALBUMS = window.ALBUMS || [];
 
   // 다음 모임 (뉴저지 시간 기준)
   var EVENTS = [
-    { name: "주일예배 · 주일학교", days: [0], h: 13, m: 30, dur: 90, place: "165 Main St. Little Ferry" },
+    { name: "주일예배와 주일학교", days: [0], h: 13, m: 30, dur: 90, place: "165 Main St. Little Ferry" },
     { name: "새벽기도회", days: [1,2,3,4,5], h: 6, m: 0, dur: 60, place: "Zoom 온라인" },
     { name: "금요기도회", days: [5], h: 20, m: 30, dur: 90, place: "Zoom 온라인" }
   ];
@@ -1137,7 +1133,7 @@ var ALBUMS = window.ALBUMS || [];
       <p class="promo-sub">찬양과 간증으로 드리는 감사의 축제</p>
       <div class="promo-when">
         <b>11월 22일(주일) 오후 1시 30분</b>
-        <span>2층 본당 · 165 Main St. Little Ferry</span>
+        <span>2층 본당, 165 Main St. Little Ferry</span>
       </div>
       <div class="promo-tags"><span>찬양</span><span>간증</span><span>감사</span></div>
       <p class="promo-verse">“감사함으로 그의 문에 들어가며<br>찬송함으로 그의 궁정에 들어가서<br>그에게 감사하며 그의 이름을 송축할지어다”</p>
