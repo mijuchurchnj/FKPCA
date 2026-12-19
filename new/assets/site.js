@@ -12,7 +12,7 @@
   var MENU = [
     { key: "about", label: "교회 소개", href: "about.html", sub: [["인사말과 비전", "about.html#greeting"], ["사명 선언문", "about.html#mission"], ["담임목사와 섬기는 사람들", "about.html#pastor"], ["오시는 길", "about.html#visit"]] },
     { key: "worship", label: "예배", href: "worship.html", sub: [["예배 안내", "worship.html#times"], ["처음 오신 분께", "worship.html#newcomers"], ["헌금 안내", "worship.html#offering"]] },
-    { key: "word", label: "말씀", href: "column.html", sub: [["목회 칼럼", "column.html"]] },
+    { key: "word", label: "목회 칼럼", href: "column.html", sub: [["목회 칼럼", "column.html"]] },
     { key: "news", label: "교회소식", href: "news.html", sub: [["주보", "news.html"], ["게시판", "board.html"]] },
     { key: "gallery", label: "갤러리", href: "gallery.html", sub: [["교회 앨범", "gallery.html"]] }
   ];
@@ -316,10 +316,7 @@
     twS.querySelector(".k").textContent = fmtDate(w.date) + " 말씀";
     twS.querySelector("h3").textContent = w.sermon ? w.sermon.title : "이번 주 주보";
     twS.querySelector(".meta").textContent = w.sermon ? [w.sermon.ref, w.sermon.preacher].filter(Boolean).join(", ") : "";
-    var ul2 = twS.querySelector("ul");
-    (w.notices || []).filter(function (n) { var m = noticeParts(n); return m && !/^(환영|성경 읽기 안내)$/.test(m[0]); }).slice(0, 3).forEach(function (n) {
-      var m = noticeParts(n), li = el("li"); li.appendChild(el("b", null, m[0])); li.appendChild(document.createTextNode(m[1].replace(/\*\*/g, ""))); ul2.appendChild(li);
-    });
+    twS.querySelector(".go").href = "news.html#w-" + w.date;
   }
   // 최신 목회 칼럼
   var twC = document.getElementById("tw-column");

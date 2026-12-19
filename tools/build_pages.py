@@ -125,7 +125,6 @@ home = head("미주제일장로교회", "뉴저지 리틀페리의 한인 장로
           <p class="k">주일 말씀</p>
           <h3>이번 주 말씀</h3>
           <p class="meta"></p>
-          <ul></ul>
           <a class="go" href="news.html">주보와 교회 소식 보기</a>
         </article>
         <article class="tw-card" id="tw-column">
@@ -323,7 +322,7 @@ worship = head("예배 안내 | 미주제일장로교회", "주일예배 오후 
 """ + tail(data=())
 
 # ---------------- 말씀 ----------------
-column = head("목회 칼럼 | 미주제일장로교회", "양영철 담임목사의 목회 칼럼", "word") + page_head("말씀", "주보에 실리는 담임목사의 목회 칼럼입니다", [("목회 칼럼", "column.html", True)], "images/hero/cross.jpg") + """
+column = head("목회 칼럼 | 미주제일장로교회", "양영철 담임목사의 목회 칼럼", "word") + page_head("목회 칼럼", "주보에 실리는 담임목사의 목회 칼럼입니다", [("목회 칼럼", "column.html", True)], "images/hero/cross.jpg") + """
 <main class="page"><div class="wrap2">
   <section class="part"><div id="column-list"></div></section>
 </div></main>
