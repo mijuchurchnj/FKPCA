@@ -2,12 +2,12 @@
 """새 홈페이지 페이지 만들기.
 사용: python3 tools/build_pages.py new   → /new/ 미리보기 (데이터·사진은 ../ 에서 읽음)
       python3 tools/build_pages.py root  → 실제 홈페이지 자리(맨 위 폴더)에 만들기
-페이지 틀(메뉴·바닥글)은 new/assets/site.js, 모양은 new/assets/site.css·content.css 에 있습니다."""
+페이지 틀(메뉴·바닥글)은 assets/site.js, 모양은 assets/site.css·content.css 에 있습니다."""
 import sys, os
 
 MODE = sys.argv[1] if len(sys.argv) > 1 else "new"
 R = "../" if MODE == "new" else ""          # 데이터·사진 위치
-A = "assets/" if MODE == "new" else "assets/"
+A = R + "assets/"
 OUT = "new" if MODE == "new" else "."
 V = "20261219"
 
