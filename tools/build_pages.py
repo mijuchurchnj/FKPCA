@@ -119,7 +119,7 @@ home = head("미주제일장로교회", "뉴저지 리틀페리의 한인 장로
 
   <section class="block" aria-labelledby="h-week">
     <div class="wrap2">
-      <div class="bhead"><h2 id="h-week">이번 주일</h2><a class="more" href="news.html">지난 주보 보기</a></div>
+      <div class="bhead"><h2 id="h-week">이번 주일</h2></div>
       <div class="thisweek">
         <article class="tw-card tw-sermon" id="tw-sermon">
           <p class="k">주일 말씀</p>
