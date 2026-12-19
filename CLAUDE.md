@@ -3,7 +3,9 @@
 정적 사이트(GitHub Pages). 담임목사(양영철 목사)가 보내는 자료를 Claude가 반영해 main에 push 한다.
 
 ## 파일 위치
-- `index.html` — 화면 전체. 주보/교회소식 데이터는 `var NEWS = [` 배열(최신 주가 맨 위).
+- `index.html` — 현재 홈페이지 화면.
+- `bulletin/news.js` — 주보/교회소식 데이터 (`window.NEWS`, 최신 주가 맨 위).
+- `new/` — 새 여러 페이지 홈페이지 미리보기 (mijuchurchnj.org/new/). `tools/build_pages.py new|root` 로 페이지를 만들고, 메뉴·화면 그리기는 `new/assets/site.js`, 모양은 `new/assets/site.css`·`content.css`.
 - `bulletin/` — 주보 이미지 (`YYYY-MM-DD-1.jpg`, `-2.jpg`)
 - `columns/columns.js` — 목회 칼럼 (`window.COLUMNS`, 날짜가 미래면 그날까지 자동 숨김)
 - `board/posts.js` — 게시판 (분류: 공지·선교 편지·자료·나눔, pinned 가능, 미래 날짜 자동 숨김)
