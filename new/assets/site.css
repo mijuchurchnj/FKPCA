@@ -200,3 +200,8 @@ body.no-scroll { overflow: hidden; }
 .tw-sermon .go { align-self: flex-start; padding: 12px 22px; border-radius: 8px; background: #f2c27e; color: #1d2a44; text-decoration: none; }
 .tw-sermon .go::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .tw-sermon:hover .go, .tw-sermon .go:focus-visible { background: #f7d39f; text-decoration: none; }
+.tw-card { padding: 26px 30px 24px; }
+.tw-sermon h3 { font-size: clamp(25px, 2.8vw, 32px); margin: 6px 0 14px; }
+.tw-sermon .meta { margin-bottom: 26px; }
+.tw-card .excerpt { -webkit-line-clamp: 3; margin-bottom: 14px; }
+@media (max-width: 900px) { .tw-card { padding: 22px; } }
