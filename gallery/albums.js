@@ -2,6 +2,17 @@
    { title: "앨범 이름", date: "YYYY-MM-DD", photos: ["gallery/폴더/01.jpg", ...] } */
 window.ALBUMS = [
  {
+  "title": "2026 성탄절 기관별 성탄 트리",
+  "date": "2026-12-24",
+  "photos": [
+   "gallery/2026-12-24-christmas-trees/01.jpg",
+   "gallery/2026-12-24-christmas-trees/02.jpg",
+   "gallery/2026-12-24-christmas-trees/03.jpg",
+   "gallery/2026-12-24-christmas-trees/04.jpg",
+   "gallery/2026-12-24-christmas-trees/05.jpg"
+  ]
+ },
+ {
   "title": "26년 추수감사축제",
   "date": "2026-11-22",
   "photos": [
