@@ -2,7 +2,7 @@
    { title: "앨범 이름", date: "YYYY-MM-DD", photos: ["gallery/폴더/01.jpg", ...] } */
 window.ALBUMS = [
  {
-  "title": "2026 성탄절 기관별 성탄 트리",
+  "title": "26년 성탄 기관 트리",
   "date": "2026-12-24",
   "photos": [
    "gallery/2026-12-24-christmas-trees/01.jpg",
