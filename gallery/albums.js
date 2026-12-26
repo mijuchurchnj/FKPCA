@@ -2,6 +2,29 @@
    { title: "앨범 이름", date: "YYYY-MM-DD", photos: ["gallery/폴더/01.jpg", ...] } */
 window.ALBUMS = [
  {
+  "title": "26년 성탄 축하 행사",
+  "date": "2026-12-24",
+  "photos": [
+   "gallery/2026-12-24-christmas/01.jpg",
+   "gallery/2026-12-24-christmas/02.jpg",
+   "gallery/2026-12-24-christmas/03.jpg",
+   "gallery/2026-12-24-christmas/04.jpg",
+   "gallery/2026-12-24-christmas/05.jpg",
+   "gallery/2026-12-24-christmas/06.jpg",
+   "gallery/2026-12-24-christmas/07.jpg",
+   "gallery/2026-12-24-christmas/08.jpg",
+   "gallery/2026-12-24-christmas/09.jpg",
+   "gallery/2026-12-24-christmas/10.jpg",
+   "gallery/2026-12-24-christmas/11.jpg",
+   "gallery/2026-12-24-christmas/12.jpg",
+   "gallery/2026-12-24-christmas/13.jpg",
+   "gallery/2026-12-24-christmas/14.jpg",
+   "gallery/2026-12-24-christmas/15.jpg",
+   "gallery/2026-12-24-christmas/16.jpg",
+   "gallery/2026-12-24-christmas/17.jpg"
+  ]
+ },
+ {
   "title": "26년 성탄 기관 트리",
   "date": "2026-12-24",
   "photos": [
